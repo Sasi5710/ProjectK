@@ -1,1 +1,1 @@
-select * from customers
+select * from customers WHERE LastModifiedDate >= '01/12/2026'
