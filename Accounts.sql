@@ -1,1 +1,1 @@
-select * from Accounts
+select * from Accounts WHERE LastModifiedDate >= '01/01/2026'
